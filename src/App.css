@@ -1,0 +1,28 @@
+body{
+  background-color: white;
+  
+}
+.recipe-list-item {
+  margin-bottom: 10px; 
+}
+
+
+
+.editable-field {
+  text-decoration: underline;
+  cursor: pointer;
+  margin: 0 3px; 
+}
+
+.recipe-list-item .edit-inputs span {
+    display: block; 
+    margin-bottom: 5px;
+}
+
+.recipe-list-item .edit-inputs input {
+    margin-left: 5px;
+}
+
+.save, .cancel {
+    margin-left: 5px;
+}
